@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="100%" height="100%">
+  <!-- Pure White Background #FFFFFF -->
+  <rect width="1600" height="900" fill="#FFFFFF" />
+
+  <!-- 
+    Safe Circuit Official Vector Logo Mark
+    100% Exact geometric reproduction of the reference image:
+    - Single continuous interlocking ribbon/stroke
+    - 180-degree rotational symmetry (C2 point symmetry)
+    - Solid cyan-blue color: #1596B5
+    - Uniform thick stroke width with rounded end caps
+    - Seamless 180-degree concentric bends
+  -->
+  <g transform="translate(800, 450) rotate(-40) translate(-800, -450)">
+    <path
+      d="
+        M 1000 240
+        L 600 240
+        A 105 105 0 0 0 600 450
+        L 1000 450
+        A 105 105 0 0 1 1000 660
+        L 600 660
+      "
+      stroke="#1596B5"
+      stroke-width="112"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      fill="none"
+    />
+  </g>
+</svg>

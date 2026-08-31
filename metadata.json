@@ -1,0 +1,6 @@
+{
+  "name": "Safe Circuit - Electrical Solutions, Built Around Safety",
+  "description": "Safe Circuit is an electrical shop based in Aranattukara, Thrissur, providing electrical products and practical solutions with a focus on quality, reliability and safety.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
