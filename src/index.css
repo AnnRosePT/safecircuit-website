@@ -6,12 +6,16 @@
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
     background-color: #FAFAFA;
     color: #141414;
+    color-scheme: light;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
   
   body {
     background-color: #FAFAFA;
     color: #141414;
     overflow-x: hidden;
+    line-height: 1.5;
   }
 
   ::selection {
@@ -22,6 +26,71 @@
 
 .font-editorial {
   font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+}
+
+.safe-circuit-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: #ffffff;
+  pointer-events: none;
+  animation: introFadeOut 0.7s ease forwards 2.9s;
+}
+
+.safe-circuit-intro__logo-wrap {
+  width: min(72vw, 560px);
+  display: grid;
+  place-items: center;
+  animation: introReveal 2.9s cubic-bezier(0.17, 0.84, 0.44, 1) forwards;
+}
+
+.safe-circuit-intro__logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.04));
+}
+
+@keyframes introReveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.38) rotate(-26deg);
+  }
+  14% {
+    opacity: 1;
+  }
+  34% {
+    transform: scale(0.94) rotate(18deg);
+  }
+  58% {
+    transform: scale(1.08) rotate(4deg);
+    opacity: 1;
+  }
+  72% {
+    transform: scale(1.02) rotate(0deg);
+    opacity: 1;
+  }
+  82% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+}
+
+@keyframes introFadeOut {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
 }
 
 /* Subtle scrollbar */
